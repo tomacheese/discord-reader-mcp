@@ -22,7 +22,7 @@
   "dependencies": {
     "@azure/functions": "4.17.1",
     "@discordjs/rest": "2.6.3",
-    "@jmespath-community/jmespath": "1.5.1",
+    "@jmespath-community/jmespath": "1.6.0",
     "@modelcontextprotocol/server": "2.4.0",
     "discord-api-types": "0.38.60",
     "zod": "4.6.7"
