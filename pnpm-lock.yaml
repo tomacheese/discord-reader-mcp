@@ -192,8 +192,8 @@ importers:
         specifier: 2.6.3
         version: 2.6.3
       '@jmespath-community/jmespath':
-        specifier: 1.5.1
-        version: 1.5.1
+        specifier: 1.6.0
+        version: 1.6.0
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
@@ -331,8 +331,8 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@jmespath-community/jmespath@1.5.1':
-    resolution: {integrity: sha512-SbVXPW3UeH1UKeXEt2zdENTX5iutM4ny4nLZC88YGeuQCA7IjJ7i7CHlW6izcR7iYdfVZW/iDld8iN8Gx1Girw==}
+  '@jmespath-community/jmespath@1.6.0':
+    resolution: {integrity: sha512-SJr6Iy2nErKvR5s8evC9APNU0fjaMvBHZubRVjHka29fdxW+9L+mPdWWW2jQTWxF6Yd/hJPYFtt/EsjWobdS9g==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -1958,7 +1958,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@jmespath-community/jmespath@1.5.1': {}
+  '@jmespath-community/jmespath@1.6.0': {}
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
