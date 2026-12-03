@@ -19,8 +19,6 @@ jobs:
     uses: book000/templates/.github/workflows/reusable-nodejs-ci-pnpm.yml@master
     permissions:
       contents: read
-    with:
-      disabled-jobs: depcheck
 
   build-and-deploy:
     needs: verify
