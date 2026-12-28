@@ -44,14 +44,13 @@ function snowflakeCursor(
     const limit = typeof params.limit === 'number' ? params.limit : defaultLimit
     if (items.length === 0 || items.length < limit) return undefined
 
-    const direction: 'before' | 'after' =
-      params.after !== undefined && params.before === undefined
-        ? 'after'
-        : params.before !== undefined && params.after === undefined
-          ? 'before'
-          : order === 'ascending'
-            ? 'after'
-            : 'before'
+    let direction: 'before' | 'after' =
+      order === 'ascending' ? 'after' : 'before'
+    if (params.after !== undefined && params.before === undefined) {
+      direction = 'after'
+    } else if (params.before !== undefined && params.after === undefined) {
+      direction = 'before'
+    }
 
     const edge =
       (direction === 'before') === (order === 'ascending')
